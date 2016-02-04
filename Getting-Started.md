@@ -1,1 +1,31 @@
-Test Test
+**[1batch.co](https://1batch.co)** is an open source photo-sharing app where you publish up to 8 photos together in one "batch". It has less than 100 lines of client-side JavaScript (plus jQuery) and less than 1,000 lines of server-side code, written in NodeJS.
+
+## Origins
+
+1batch started as my idea for a mobile app on Christmas 2015. I couldn't imagine it "becoming profitable" or "going viral"; it was definitely not a quit-your-day-job moment. But as I wrote it, I was finally making reusable, practical code for pain points like setting up a login, OAuth with PassportJS, uploading photos with S3 and Cloudinary... features which are essential to most apps, but woefully unexplained or poorly exemplified in current documentation.  There were times that it was hard for me to continue on 1batch because PassportJS plugins were confusing, or the guides for file uploads in Express were outdated. Meanwhile, I was seeing a crop of new apps warning that "the state of web development in 2016" was a minefield of complicated, competing frameworks. I've used some Angular and React code in my own apps, but knew that a simple social app could exist without any of that. 1batch was a chance for me to resolve the technical issues and explain how to make a simple web app.
+
+## Layout
+
+### Getting started in JavaScript and NodeJS
+
+If you haven't written JavaScript and jQuery code before, you ought to do that before diving into this guide. Some resources include Codecademy, CodeSchool, and books.
+
+If you haven't written code for NodeJS before, first check out my guide to publishing a module on NPM, [Scraping by in NodeJS](https://github.com/mapmeld/scraping-by-in-nodejs).
+
+### Setting up your app
+
+```git init```
+
+```npm init```
+
+### Setting up the basic ExpressJS server
+
+### Storing data in MongoDB
+
+### Logging in with PassportJS
+
+### Logging in with a Google Account
+
+### Uploading to Cloudinary
+
+### Testing with Mocha and Supertest
