@@ -12,11 +12,13 @@ If you haven't written JavaScript and jQuery code before, you ought to do that b
 
 If you haven't written code for NodeJS before, first check out my guide to publishing a module on NPM, [Scraping by in NodeJS](https://github.com/mapmeld/scraping-by-in-nodejs).
 
-### Setting up your app
+### Install Prerequisites
 
-```git init```
+Install git, NodeJS (4 or 5), and MongoDB.
 
-```npm init```
+Developers need to install a lot of different software, and some software requires other software to be installed before it. On a Mac, I use [Homebrew](http://brew.sh/) to install everything. On Linux, the computer comes with a package manager, but install instructions depend on if your machine is Ubuntu, Fedora, or another type of Linux.
+
+### [[1. Setting up your app]]
 
 ### Setting up the basic ExpressJS server
 
