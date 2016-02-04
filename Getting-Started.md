@@ -20,14 +20,14 @@ Developers need to install a lot of different software, and some software requir
 
 ### [[1. Setting up your app]]
 
-### Setting up the basic ExpressJS server
+### [[2. Setting up the basic Express server]]
 
-### Storing data in MongoDB
+### [[3. Storing data in MongoDB]]
 
-### Logging in with PassportJS
+### [[4. Logging in with PassportJS]]
 
-### Logging in with a Google Account
+### [[5. Logging in with a Google Account]]
 
-### Uploading to Cloudinary
+### [[6. Uploading to Cloudinary]]
 
-### Testing with Mocha and Supertest
+### [[7. Testing with Mocha and Supertest]]
