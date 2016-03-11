@@ -4,7 +4,7 @@ Welcome to the 1batch wiki!
 
 ## Origins
 
-1batch started as my idea for a mobile app on Christmas 2015. I couldn't imagine it "becoming profitable" or "going viral"; it was definitely not a quit-your-day-job moment. But as I wrote it, I was finally making reusable, practical code for pain points like setting up a login, OAuth with PassportJS, uploading photos with S3 and Cloudinary... features which are essential to most apps, but woefully unexplained or poorly exemplified in current documentation.  There were times that it was hard for me to continue on 1batch because PassportJS plugins were confusing, or the guides for file uploads in Express were outdated. Meanwhile, I was seeing a crop of new apps warning that "the state of web development in 2016" was a minefield of complicated, competing frameworks. I've used some Angular and React code in my own apps, but knew that a simple social app could exist without any of that. 1batch was a chance for me to resolve the technical issues and explain how to make a simple web app.
+1batch started as my idea for a mobile app on Christmas 2015. I couldn't imagine it "becoming profitable" or "going viral"; it was definitely not a quit-your-day-job moment. But it involved making reusable, practical code for pain points like setting up logins, uploading photos, managing user relationships... core features of any app, but woefully unexplained or poorly explained in current documentation.  There were times that it was hard to continue writing 1batch because PassportJS plugins were confusing, guides for file uploads were outdated, and using the next-gen KoaJS framework isn't well-documented. Meanwhile, I was seeing a crop of new apps warning that "the state of web development in 2016" was a minefield of complicated, competing frameworks. I've used some Angular and React code in my own apps, but knew that a simple social app could exist without any of that. 1batch was a chance for me to resolve the technical issues and explain how to make a simple web app.
 
 ## Layout
 
@@ -16,13 +16,13 @@ If you haven't written code for NodeJS before, first check out my guide to publi
 
 ### Install Prerequisites
 
-Install git, NodeJS (4 or 5), and MongoDB.
+Install git, the latest version of NodeJS, and MongoDB.
 
-Developers need to install a lot of different software, and some software requires other software to be installed before it. On a Mac, I use [Homebrew](http://brew.sh/) to install everything. On Linux, the computer comes with a package manager, but install instructions depend on if your machine is Ubuntu, Fedora, or another type of Linux.
+On a Mac, I use [Homebrew](http://brew.sh/) to install everything. On Linux, the computer comes with a package manager, but install instructions depend on if your machine is Ubuntu, Fedora, or another type of Linux.
 
 ### [[1. Setting up your app]]
 
-### [[2. Setting up the basic Express server]]
+### [[2. Setting up a basic KoaJS server]]
 
 ### [[3. Storing data in MongoDB]]
 
