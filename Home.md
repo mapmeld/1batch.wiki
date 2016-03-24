@@ -20,22 +20,22 @@ Install git, the latest version of NodeJS, and MongoDB.
 
 On a Mac, I use [Homebrew](http://brew.sh/) to install everything. On Linux, the computer comes with a package manager, but install instructions depend on if your machine is Ubuntu, Fedora, or another type of Linux.
 
-### [[1. Setting up your app]]
+### [[01. Setting up your app]]
 
-### [[2. Setting up a basic KoaJS server]]
+### [[02. Setting up a basic KoaJS server]]
 
-### [[3. Storing data in MongoDB]]
+### [[03. Storing data in MongoDB]]
 
-### [[4. Logging in with PassportJS]]
+### [[04. Logging in with PassportJS]]
 
-### [[5. Logging in with a Google Account]]
+### [[05. Logging in with a Google Account]]
 
-### [[6. Uploading to Cloudinary]]
+### [[06. Uploading to Cloudinary]]
 
-### [[7. User profiles and publishes]]
+### [[07. User profiles and publishes]]
 
-### [[8. Following and blocking other users]]
+### [[08. Following and blocking other users]]
 
-### [[9. Show Posts in a News Feed]]
+### [[09. Show Posts in a News Feed]]
 
 ### [[10. Testing with Mocha and Supertest]]
