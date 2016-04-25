@@ -34,9 +34,9 @@ On a Mac, I use [Homebrew](http://brew.sh/) to install everything. On Linux, the
 
 ### [[07. User profiles and publishes]]
 
-### [[08. Individual Images and Commenting]]
+### [[08. Following and blocking other users]]
 
-### [[09. Following and blocking other users]]
+### [[09. Individual Images and Commenting]]
 
 ### [[10. Show Posts in a News Feed]]
 
