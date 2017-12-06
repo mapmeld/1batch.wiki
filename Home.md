@@ -1,6 +1,6 @@
 Welcome to the 1batch wiki!
 
-**[1batch.co](https://1batch.co)** is an open source photo-sharing app where you publish up to 8 photos together in one "batch". It has less than 100 lines of client-side JavaScript (plus jQuery) and less than 1,000 lines of server-side code, written in NodeJS.
+**1batch** is an open source photo-sharing app where you publish up to 8 photos together in one "batch". It has less than 100 lines of client-side JavaScript (plus jQuery) and less than 1,000 lines of server-side code, written in NodeJS.
 
 ## Origins
 
